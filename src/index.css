@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* 
+@tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+/* --- Optional Custom Global Styles --- */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-800 transition;
+}
+
+/* --- Optional AntD Overrides --- */
+.ant-btn-primary {
+  @apply bg-blue-600 border-none hover:bg-blue-700;
+}

@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+
+
+/* Tailwind core layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+/* Ant Design reset styles */
+@import "antd/dist/reset.css";
+
+/* Global body styling */
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+a {
+  @apply text-blue-600 hover:text-blue-800 transition-colors;
+}
+
+/* AntD primary button override */
+.ant-btn-primary {
+  @apply bg-blue-600 border-none hover:bg-blue-700;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.5);
+  border-radius: 4px;
+}
+

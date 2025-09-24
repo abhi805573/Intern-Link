@@ -1,0 +1,59 @@
+/* App.css */
+
+/* 🌟 Global app-level overrides (optional) */
+
+/* Body defaults (AntD + Tailwind ke sath blend) */
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f9fafb; /* Tailwind gray-50 */
+  color: #1f2937;           /* Tailwind gray-800 */
+}
+
+/* Ant Design button override */
+.ant-btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Ant Design card override */
+.ant-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Navbar custom styling */
+.navbar {
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb; /* Tailwind gray-200 */
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Navbar logo */
+.navbar-logo {
+  height: 40px;
+  width: auto;
+  cursor: pointer;
+}
+
+/* Navbar links */
+.navbar-links a {
+  margin-left: 1.25rem;
+  color: #374151; /* Tailwind gray-700 */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #2563eb; /* Tailwind blue-600 */
+}
+
+/* Utility: page container */
+.page-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
